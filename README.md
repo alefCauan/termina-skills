@@ -23,10 +23,7 @@ This repository **ships no game files**. The ready-to-extract (drop-in) package 
 > **Warning:** the drop-in was made for the current game version. If an update changes this file, wait for a new version of the mod.
 
 ## Uninstall
-Any of these brings the original back:
-- Extract `clean-battle-skills-restore-original.zip` (in [Releases](https://github.com/alefCauan/termina-skills/releases)) over the game folder.
-- Restore the backup you made.
-- Verify game file integrity on Steam.
+Restore the backup you made, or verify game file integrity on Steam.
 
 ## Notes
 - The drop-in replaces a single small file, which keeps the game's original code with the mod added at the end.
@@ -53,10 +50,7 @@ Este repositório **não contém nenhum arquivo do jogo**. O pacote pronto para 
 > **Aviso:** o drop-in foi feito para a versão atual do jogo. Se uma atualização mudar esse arquivo, espere uma versão nova do mod.
 
 ### Desinstalar
-Qualquer uma destas opções volta ao original:
-- Extraia `clean-battle-skills-restore-original.zip` (em [Releases](https://github.com/alefCauan/termina-skills/releases)) sobre a pasta do jogo.
-- Restaure o backup que você fez.
-- Verifique a integridade dos arquivos na Steam.
+Restaure o backup que você fez ou verifique a integridade dos arquivos na Steam.
 
 ### Observações
 - O drop-in troca um único arquivo pequeno, que mantém o código original do jogo com o mod no final.
